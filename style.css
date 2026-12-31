@@ -80,3 +80,15 @@ footer a{min-height:44px;display:flex;align-items:center}footer span:first-child
 .tile.plot-and-popcorn .art{padding-top:74px}.tile.plot-and-popcorn .ticket{width:min(100%,240px)}
 .hero .ticket{width:186px;margin-top:34px}.hero .ticket b{font-size:100px}.hero .ticket div{font-size:20px;margin-inline:16px}.hero .ticket small{font-size:13px}
 .hero .pin{width:178px;margin-top:30px}.hero .pin figcaption{font-size:20px}
+/* questions */
+.jump{gap:0 24px;margin-top:14px}.jump a{min-height:44px;display:flex;align-items:center;font-weight:600}
+.doc section[id]{scroll-margin-top:16px}
+details{border-bottom:1px solid #d9dbe2}details:first-child{border-top:1px solid #d9dbe2}
+summary{min-height:52px;padding:12px 36px 12px 0;font-weight:600;font-size:18px;line-height:1.4;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:18px;width:9px;height:9px;border:solid #5a5f6b;border-width:0 2px 2px 0;rotate:45deg}
+details[open] summary::after{rotate:225deg;top:23px}
+summary:focus-visible{outline:3px solid #3a86c8;outline-offset:3px;border-radius:6px}
+.doc details p{margin:0 0 18px}
+.more{margin:28px 0 0;font-weight:600}
+details:last-child{border-bottom:0}
