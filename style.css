@@ -1,7 +1,7 @@
-@font-face{font-family:Instrument;src:url(assets/instrument.woff2);font-weight:400 700}
-@font-face{font-family:Sofia;src:url(assets/sofia.woff2);font-weight:400 900}
-@font-face{font-family:Poppins;src:url(assets/poppins.woff2);font-weight:600}
-@font-face{font-family:Gochi;src:url(assets/gochi.woff2)}
+@font-face{font-display:swap;font-family:Instrument;src:url(assets/instrument.woff2);font-weight:400 700}
+@font-face{font-display:swap;font-family:Sofia;src:url(assets/sofia.woff2);font-weight:400 900}
+@font-face{font-display:swap;font-family:Poppins;src:url(assets/poppins.woff2);font-weight:600}
+@font-face{font-display:swap;font-family:Gochi;src:url(assets/gochi.woff2)}
 *{box-sizing:border-box;min-width:0}
 html{height:100%;-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100%;display:flex;flex-direction:column;background:#fff;color:#17191f;color-scheme:light;font:17px/1.55 Instrument,system-ui,sans-serif;overflow-x:clip}
@@ -128,4 +128,8 @@ details:last-child{border-bottom:0}
  footer{background:#1b1e26}
  .note,.todo{color:#17191f}
 }
+/* technical */
+.tile:focus-visible{outline:3px solid #fff;outline-offset:-6px;box-shadow:inset 0 0 0 8px #17191f;border-radius:0}
+.all a:focus-visible{outline-color:#fff}
+@media print{body{background:#fff;color:#000}.apps,.jump,.tabs,footer,.pic,.clap{display:none!important}.hero{background:none!important;color:#000!important}.say{text-shadow:none!important}details::details-content{content-visibility:visible;display:block}summary::after{display:none}}
 .doc ul{margin:4px 0 22px;padding-left:1.2em;max-width:64ch}.doc li{margin:6px 0}
