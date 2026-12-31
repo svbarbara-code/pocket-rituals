@@ -92,3 +92,39 @@ summary:focus-visible{outline:3px solid #3a86c8;outline-offset:3px;border-radius
 .doc details p{margin:0 0 18px}
 .more{margin:28px 0 0;font-weight:600}
 details:last-child{border-bottom:0}
+
+/* phone layout and dark mode, 31 Dec 2026 */
+
+.hero .pic{align-items:start}
+.say p,.cap p{text-wrap:balance}
+.lead h1{text-wrap:wrap}
+.more a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:1100px){.hero .wheel{width:300px}}
+@media(max-width:760px){
+ header .w{padding-block:4px 8px;row-gap:0}
+ .apps{gap:0 12px;font-size:14px}
+ .hero .w{padding-block:20px}
+ .hero.plot-and-popcorn .w{padding-top:56px}
+ .all .w{padding-block:24px 16px}
+ .jump{margin-top:4px}
+ .doc{padding-block:24px 40px}
+ .doc section+section{margin-top:18px;padding-top:28px}
+ .tile{min-height:0}
+ .tile .art{padding:24px 24px 20px}
+ .tile.plot-and-popcorn .art{padding-top:64px}
+ .tile.plot-and-popcorn .ticket{width:170px}
+ .tile .ticket b{font-size:92px}.tile .ticket div{font-size:19px;margin-inline:14px}.tile .ticket small{font-size:12px}
+ .tile .wheel{width:210px}.tile .pin{width:180px}
+}
+@media(prefers-color-scheme:dark){
+ body{background:#0e0f13;color:#eceef3;color-scheme:dark}
+ .apps a,.tabs a,.lead p,.same dd{color:#abb0bd}
+ .apps a[aria-current]{color:#fff;box-shadow:inset 0 -3px #fff}
+ .tabs a[aria-current]{color:#fff;box-shadow:inset 0 -4px #fff}
+ .tabs,.doc section+section,details,details:first-child{border-color:#343842}
+ summary::after{border-color:#abb0bd}
+ .plot-and-popcorn,.all{background:#1b1e26}
+ .ten-slices{background:#262a40;color:#eceef8}
+ footer{background:#1b1e26}
+ .note,.todo{color:#17191f}
+}
