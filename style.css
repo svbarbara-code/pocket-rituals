@@ -44,7 +44,6 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:
 .pin img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:40% 30%}
 .pin figcaption{font:25px/1.9 Gochi,cursive;text-align:center}
 .pin::before{content:"";position:absolute;width:86px;height:26px;background:#f3a9c4e0;top:-13px;left:calc(50% - 43px);rotate:-3deg}
-.pin .grey{filter:grayscale(1)}.pin .col{position:absolute;inset:11px 11px auto;width:calc(100% - 22px);clip-path:inset(0 0 0 50%)}
 .same{padding-block:clamp(36px,5vw,64px)}
 .same h2{font-size:30px;line-height:1.1;margin:0 0 20px}
 .same dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 36px;margin:0}
