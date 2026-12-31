@@ -142,7 +142,14 @@ details:last-child{border-bottom:0}
 .bk b{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;color:#fff;font:600 11px Instrument,sans-serif;letter-spacing:.05em}.bk.yr b{font-size:16px}
 .tile .shelf{width:244px;height:207px;padding:0 14px 11px;gap:6px}.tile .bk{width:38px}.tile .bk.yr{width:45px}
 .hero .shelf{margin-top:18px}
-.wall{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:1100px){.wall{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.wall{grid-template-columns:1fr}}
 @media(prefers-color-scheme:dark){.kept-pages{background:#231c22;color:#f6efe5}}
+/* Luck Jar */
+@font-face{font-family:Fredoka;src:url(assets/fredoka.woff2);font-weight:300 700;font-display:swap}
+.luck-jar{background:#8ccfc2;color:#0f332d}.luck-jar :is(h1,h2){font-family:Fredoka,Instrument,sans-serif;font-weight:600;letter-spacing:0}
+.jar{display:block;width:min(100%,330px)}.hero .jar{width:auto;height:240px;margin-top:20px;max-width:none}
+@media(max-width:760px){.tile .jar{width:240px}}
+@media(prefers-color-scheme:dark){.luck-jar{background:#15443c;color:#eafaf6}}
+/* five panels: three above, two below; two by two on a tablet; one on a phone */
+.wall{grid-template-columns:repeat(6,minmax(0,1fr))}.tile{grid-column:span 2}.tile:nth-child(n+4){grid-column:span 3}
+@media(max-width:1000px){.tile,.tile:nth-child(n+4){grid-column:span 3}.tile:last-child{grid-column:1/-1}}
+@media(max-width:760px){.wall{grid-template-columns:minmax(0,1fr)}.tile,.tile:nth-child(n),.tile:last-child{grid-column:auto}}
