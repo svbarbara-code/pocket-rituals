@@ -146,10 +146,14 @@ details:last-child{border-bottom:0}
 /* Luck Jar */
 @font-face{font-family:Fredoka;src:url(assets/fredoka.woff2);font-weight:300 700;font-display:swap}
 .luck-jar{background:#8ccfc2;color:#0f332d}.luck-jar :is(h1,h2){font-family:Fredoka,Instrument,sans-serif;font-weight:600;letter-spacing:0}
-.jar{display:block;width:min(100%,330px)}.hero .jar{width:auto;height:240px;margin-top:20px;max-width:none}
-@media(max-width:760px){.tile .jar{width:240px}}
+.jar{display:block;width:min(100%,250px)}.hero .jar{width:auto;height:240px;margin-top:20px;max-width:none}
+@media(max-width:760px){.tile .jar{width:190px}}
 @media(prefers-color-scheme:dark){.luck-jar{background:#15443c;color:#eafaf6}}
-/* five panels: three above, two below; two by two on a tablet; one on a phone */
-.wall{grid-template-columns:repeat(6,minmax(0,1fr))}.tile{grid-column:span 2}.tile:nth-child(n+4){grid-column:span 3}
-@media(max-width:1000px){.tile,.tile:nth-child(n+4){grid-column:span 3}.tile:last-child{grid-column:1/-1}}
-@media(max-width:760px){.wall{grid-template-columns:minmax(0,1fr)}.tile,.tile:nth-child(n),.tile:last-child{grid-column:auto}}
+/* Hello Shelf */
+.hello-shelf{background:#f3cf7c;color:#3a2708}.hello-shelf :is(h1,h2){font-family:Fredoka,Instrument,sans-serif;font-weight:600;letter-spacing:0}
+.dolls{display:block;width:min(100%,360px)}.hero .dolls{width:min(100%,400px);margin-top:20px}
+@media(prefers-color-scheme:dark){.hello-shelf{background:#4a3410;color:#fdf3dc}}
+/* six panels: three by two; two by three on a tablet; one on a phone */
+.wall{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.wall{grid-template-columns:minmax(0,1fr)}}
