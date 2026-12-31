@@ -128,3 +128,4 @@ details:last-child{border-bottom:0}
  footer{background:#1b1e26}
  .note,.todo{color:#17191f}
 }
+.doc ul{margin:4px 0 22px;padding-left:1.2em;max-width:64ch}.doc li{margin:6px 0}
